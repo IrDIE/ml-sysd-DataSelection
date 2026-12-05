@@ -31,8 +31,12 @@ def fit_predict(x, y, train, evaluate):
     a = (a - mu) / sigma
     target = y[train].reshape(len(train), -1)
     center = target.mean(axis=0)
-    weights = np.linalg.solve(a.T @ a + np.eye(a.shape[1]), a.T @ (target - center))
-    pred = (x[evaluate] - mu) / sigma @ weights + center
+    gram = np.einsum("ni,nj->ij", a, a)
+    rhs = np.einsum("ni,nj->ij", a, target - center)
+    weights = np.linalg.solve(gram + np.eye(a.shape[1]), rhs)
+    pred = np.einsum("ni,ij->nj", (x[evaluate] - mu) / sigma, weights) + center
+    if not np.isfinite(pred).all():
+        raise ValueError("Non-finite trajectory prediction")
     return pred.reshape(-1, len(HORIZONS), 2)
 
 
