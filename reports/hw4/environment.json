@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-15T05:39:42+00:00",
+  "os": "Darwin",
+  "os_release": "25.2.0",
+  "architecture": "arm64",
+  "python": "3.12.15",
+  "model_version": "adaptive-v1-s11-701534fc31d00bd3",
+  "warmup_per_scenario": 8
+}
