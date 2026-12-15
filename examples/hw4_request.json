@@ -1,0 +1,10 @@
+{
+  "snapshot": "demo-1",
+  "seed": 11,
+  "budget": 2,
+  "candidates": [
+    {"id": "s1", "ride": "r1", "group": "G1", "context": "straight"},
+    {"id": "s2", "ride": "r2", "group": "G3", "context": "turn"},
+    {"id": "s3", "ride": "r3", "group": "G3", "context": "turn"}
+  ]
+}
