@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="235" viewBox="0 0 620 235">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="12" fill="#222">
+<text x="12" y="18">Test ADE, м · среднее пяти запусков · ниже лучше</text>
+<path d="M66 175.0h355" stroke="#ddd"/>
+<text x="8" y="179.0">0.768</text>
+<path d="M66 133.33333333333346h355" stroke="#ddd"/>
+<text x="8" y="137.33333333333346">0.782</text>
+<path d="M66 91.66666666666656h355" stroke="#ddd"/>
+<text x="8" y="95.66666666666656">0.795</text>
+<path d="M66 49.999999999999986h355" stroke="#ddd"/>
+<text x="8" y="53.999999999999986">0.809</text>
+<polyline points="80.0,94.14680344955607 204.8,136.41852677253473 392.0,145.35770432408947" fill="none" stroke="#1f6695" stroke-width="2"/>
+<circle cx="80.0" cy="94.14680344955607" r="3" fill="#1f6695"/>
+<text x="70.0" y="198">448</text>
+<circle cx="204.8" cy="136.41852677253473" r="3" fill="#1f6695"/>
+<text x="194.8" y="198">544</text>
+<circle cx="392.0" cy="145.35770432408947" r="3" fill="#1f6695"/>
+<text x="382.0" y="198">688</text>
+<text x="453" y="65" fill="#1f6695">random</text>
+<polyline points="80.0,56.015220501959035 204.8,90.74377830987885 392.0,129.66503223235037" fill="none" stroke="#ab6216" stroke-width="2"/>
+<circle cx="80.0" cy="56.015220501959035" r="3" fill="#ab6216"/>
+<circle cx="204.8" cy="90.74377830987885" r="3" fill="#ab6216"/>
+<circle cx="392.0" cy="129.66503223235037" r="3" fill="#ab6216"/>
+<text x="453" y="89" fill="#ab6216">stratified</text>
+<polyline points="80.0,94.05930561348362 204.8,140.7482046164189 392.0,168.98477949804098" fill="none" stroke="#217650" stroke-width="2"/>
+<circle cx="80.0" cy="94.05930561348362" r="3" fill="#217650"/>
+<circle cx="204.8" cy="140.7482046164189" r="3" fill="#217650"/>
+<circle cx="392.0" cy="168.98477949804098" r="3" fill="#217650"/>
+<text x="453" y="113" fill="#217650">adaptive</text>
+<text x="145" y="223">Число обучающих сцен</text>
+</g></svg>
